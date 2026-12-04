@@ -1,5 +1,7 @@
 # Compound climate hazard, exposure and socio-economic disadvantage across Australia, 2001–2024
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24835891.svg)](https://doi.org/10.5281/zenodo.24835891)
+
 Code, processed data and outputs for the manuscript
 
 > **Compound climate hazard, exposure and socio-economic disadvantage across Australia, 2001–2024: an anomaly-based index with uncertainty analysis and independent validation.**
@@ -70,4 +72,4 @@ Code (`notebooks/`, `tools/`): MIT licence (see `LICENSE`). Derived data and res
 
 ## Citation
 
-If you use this material, please cite the article (details will be added on publication) and this repository (see `CITATION.cff`).
+If you use this material, please cite the article (details will be added on publication) and this repository: Rasul, A. (2026). *Compound climate hazard, exposure and socio-economic disadvantage across Australia, 2001–2024: code and data*. Zenodo. https://doi.org/10.5281/zenodo.24835891
