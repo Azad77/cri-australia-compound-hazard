@@ -1,0 +1,28 @@
+{
+  "grid": {
+    "res_deg": 0.25,
+    "lon": [
+      112.0,
+      154.0
+    ],
+    "lat": [
+      -44.0,
+      -10.0
+    ],
+    "nrow": 136,
+    "ncol": 168,
+    "crs": "EPSG:4326"
+  },
+  "years": [
+    2001,
+    2024
+  ],
+  "land_cells": 11489,
+  "land_area_km2": 7948576.208316406,
+  "pdsi_valid_share": 1.0,
+  "tmax_valid_share": 1.0,
+  "ndvi_valid_share": 0.9993870949023704,
+  "burn_valid_share": 0.9959444903821046,
+  "population_total": 21239309.07245468,
+  "irsd_cells": 11297
+}

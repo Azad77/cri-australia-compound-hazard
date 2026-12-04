@@ -1,0 +1,8 @@
+{
+  "title": "Compound climate hazard, exposure and socio-economic disadvantage across Australia, 2001–2024: code and data",
+  "upload_type": "software",
+  "description": "Jupyter notebooks, processed data cubes (2001–2024, 0.25°), GeoTIFF outputs and SA2 risk table for an anomaly-based Compound Climate Hazard Index for Australia with Monte Carlo uncertainty analysis and independent validation.",
+  "creators": [{"name": "Rasul, Azad", "affiliation": "Soran University"}],
+  "license": "MIT",
+  "keywords": ["compound climate hazard", "composite index", "social vulnerability", "remote sensing", "Black Summer", "Australia"]
+}

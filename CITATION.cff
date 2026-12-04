@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Compound climate hazard, exposure and socio-economic disadvantage across Australia, 2001–2024: code and data"
+authors:
+  - family-names: Rasul
+    given-names: Azad
+    affiliation: "Department of Geography, Soran University, Iraq"
+    email: azad.rasul@soran.edu.iq
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/Azad77/cri-australia-compound-hazard"
+keywords:
+  - compound climate hazard
+  - composite index
+  - social vulnerability
+  - remote sensing
+  - Black Summer
+  - Australia

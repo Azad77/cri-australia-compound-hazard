@@ -1,0 +1,4 @@
+Scheme,P90 threshold,High-hazard cells,High-hazard area (M km2),Population in high-hazard cells (M),Jaccard overlap with Equal
+Equal,0.736,1149,0.82,0.08,1.0
+Expert,0.738,1149,0.813,0.13,0.84
+PCA (OECD),0.741,1149,0.82,0.08,0.89

@@ -1,0 +1,6 @@
+,"A: MODIS burned area, national – RF permutation importance (ΔAUC)","A: MODIS burned area, national – LR standardised coefficient","B: Agency perimeters, five states – RF permutation importance (ΔAUC)","B: Agency perimeters, five states – LR standardised coefficient"
+D,0.031,-0.556,0.013,-0.034
+T,0.01,0.211,-0.0,-0.014
+V,0.042,-0.721,0.001,-0.305
+F,0.148,1.09,0.043,0.652
+NDVI climatology (fuel proxy),0.124,0.931,0.264,2.281

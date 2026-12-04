@@ -1,0 +1,3 @@
+Comparison,Spatial Spearman 2017–2023 (cells),"Temporal Pearson r, national annual 2001–2023",cells
+Drought: D (TerraClimate PDSI) vs D_AGCD (rainfall deficiency),0.421,0.956,11489
+Heat: T (TerraClimate) vs T_AGCD,0.736,0.992,11489

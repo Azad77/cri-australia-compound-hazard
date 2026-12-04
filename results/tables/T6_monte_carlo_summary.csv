@@ -1,0 +1,5 @@
+Metric,Value
+Cells with P(top decile) >= 0.8 (robust hotspots),286.0
+Robust hotspot area (M km2),0.21
+Median 90% percentile-interval width,0.414
+"Spearman(main Equal, MC median)",0.99

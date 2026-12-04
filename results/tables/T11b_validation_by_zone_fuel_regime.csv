@@ -1,0 +1,79 @@
+Outcome,Zone,NDVI quintile,NDVI range,cells,burned cells,Score,AUC,CI low,CI high
+"A: MODIS burned area, national",Tropical (N of 23.44°S),1,0.01–0.21,421,19,"CCHI equal (D,T,V,F)",0.498,0.312,0.692
+"A: MODIS burned area, national",Tropical (N of 23.44°S),1,0.01–0.21,421,19,"Climate anomalies only (D,T,V)",0.358,0.195,0.528
+"A: MODIS burned area, national",Tropical (N of 23.44°S),1,0.01–0.21,421,19,Drought frequency D,0.127,0.065,0.228
+"A: MODIS burned area, national",Tropical (N of 23.44°S),1,0.01–0.21,421,19,Heat frequency T,0.701,0.474,0.86
+"A: MODIS burned area, national",Tropical (N of 23.44°S),1,0.01–0.21,421,19,Vegetation stress V,0.393,0.253,0.547
+"A: MODIS burned area, national",Tropical (N of 23.44°S),1,0.01–0.21,421,19,Fire history F,0.795,0.643,0.929
+"A: MODIS burned area, national",Tropical (N of 23.44°S),2,0.21–0.23,880,57,"CCHI equal (D,T,V,F)",0.331,0.245,0.463
+"A: MODIS burned area, national",Tropical (N of 23.44°S),2,0.21–0.23,880,57,"Climate anomalies only (D,T,V)",0.267,0.194,0.354
+"A: MODIS burned area, national",Tropical (N of 23.44°S),2,0.21–0.23,880,57,Drought frequency D,0.255,0.149,0.392
+"A: MODIS burned area, national",Tropical (N of 23.44°S),2,0.21–0.23,880,57,Heat frequency T,0.534,0.41,0.648
+"A: MODIS burned area, national",Tropical (N of 23.44°S),2,0.21–0.23,880,57,Vegetation stress V,0.249,0.174,0.34
+"A: MODIS burned area, national",Tropical (N of 23.44°S),2,0.21–0.23,880,57,Fire history F,0.561,0.442,0.729
+"A: MODIS burned area, national",Tropical (N of 23.44°S),3,0.23–0.31,1160,116,"CCHI equal (D,T,V,F)",0.301,0.209,0.402
+"A: MODIS burned area, national",Tropical (N of 23.44°S),3,0.23–0.31,1160,116,"Climate anomalies only (D,T,V)",0.201,0.139,0.279
+"A: MODIS burned area, national",Tropical (N of 23.44°S),3,0.23–0.31,1160,116,Drought frequency D,0.233,0.16,0.308
+"A: MODIS burned area, national",Tropical (N of 23.44°S),3,0.23–0.31,1160,116,Heat frequency T,0.374,0.302,0.475
+"A: MODIS burned area, national",Tropical (N of 23.44°S),3,0.23–0.31,1160,116,Vegetation stress V,0.217,0.146,0.29
+"A: MODIS burned area, national",Tropical (N of 23.44°S),3,0.23–0.31,1160,116,Fire history F,0.695,0.577,0.779
+"A: MODIS burned area, national",Tropical (N of 23.44°S),4,0.31–0.42,1066,393,"CCHI equal (D,T,V,F)",0.464,0.363,0.575
+"A: MODIS burned area, national",Tropical (N of 23.44°S),4,0.31–0.42,1066,393,"Climate anomalies only (D,T,V)",0.327,0.246,0.434
+"A: MODIS burned area, national",Tropical (N of 23.44°S),4,0.31–0.42,1066,393,Drought frequency D,0.418,0.334,0.524
+"A: MODIS burned area, national",Tropical (N of 23.44°S),4,0.31–0.42,1066,393,Heat frequency T,0.42,0.326,0.524
+"A: MODIS burned area, national",Tropical (N of 23.44°S),4,0.31–0.42,1066,393,Vegetation stress V,0.284,0.21,0.378
+"A: MODIS burned area, national",Tropical (N of 23.44°S),4,0.31–0.42,1066,393,Fire history F,0.816,0.742,0.884
+"A: MODIS burned area, national",Tropical (N of 23.44°S),5,0.42–0.84,740,501,"CCHI equal (D,T,V,F)",0.688,0.563,0.79
+"A: MODIS burned area, national",Tropical (N of 23.44°S),5,0.42–0.84,740,501,"Climate anomalies only (D,T,V)",0.546,0.413,0.668
+"A: MODIS burned area, national",Tropical (N of 23.44°S),5,0.42–0.84,740,501,Drought frequency D,0.589,0.451,0.706
+"A: MODIS burned area, national",Tropical (N of 23.44°S),5,0.42–0.84,740,501,Heat frequency T,0.607,0.466,0.726
+"A: MODIS burned area, national",Tropical (N of 23.44°S),5,0.42–0.84,740,501,Vegetation stress V,0.383,0.288,0.474
+"A: MODIS burned area, national",Tropical (N of 23.44°S),5,0.42–0.84,740,501,Fire history F,0.902,0.856,0.939
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),1,0.01–0.21,1877,13,"CCHI equal (D,T,V,F)",0.438,0.306,0.625
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),1,0.01–0.21,1877,13,"Climate anomalies only (D,T,V)",0.323,0.185,0.527
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),1,0.01–0.21,1877,13,Drought frequency D,0.193,0.08,0.36
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),1,0.01–0.21,1877,13,Heat frequency T,0.471,0.262,0.661
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),1,0.01–0.21,1877,13,Vegetation stress V,0.554,0.323,0.803
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),1,0.01–0.21,1877,13,Fire history F,0.667,0.521,0.814
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),2,0.21–0.23,1418,88,"CCHI equal (D,T,V,F)",0.457,0.314,0.622
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),2,0.21–0.23,1418,88,"Climate anomalies only (D,T,V)",0.405,0.279,0.56
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),2,0.21–0.23,1418,88,Drought frequency D,0.352,0.255,0.453
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),2,0.21–0.23,1418,88,Heat frequency T,0.543,0.422,0.706
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),2,0.21–0.23,1418,88,Vegetation stress V,0.403,0.297,0.521
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),2,0.21–0.23,1418,88,Fire history F,0.619,0.497,0.74
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),3,0.23–0.31,1137,28,"CCHI equal (D,T,V,F)",0.433,0.313,0.618
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),3,0.23–0.31,1137,28,"Climate anomalies only (D,T,V)",0.33,0.212,0.5
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),3,0.23–0.31,1137,28,Drought frequency D,0.336,0.241,0.47
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),3,0.23–0.31,1137,28,Heat frequency T,0.463,0.294,0.643
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),3,0.23–0.31,1137,28,Vegetation stress V,0.29,0.186,0.459
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),3,0.23–0.31,1137,28,Fire history F,0.771,0.688,0.874
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),4,0.31–0.42,1232,71,"CCHI equal (D,T,V,F)",0.141,0.094,0.203
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),4,0.31–0.42,1232,71,"Climate anomalies only (D,T,V)",0.104,0.061,0.169
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),4,0.31–0.42,1232,71,Drought frequency D,0.127,0.076,0.201
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),4,0.31–0.42,1232,71,Heat frequency T,0.165,0.099,0.253
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),4,0.31–0.42,1232,71,Vegetation stress V,0.192,0.145,0.261
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),4,0.31–0.42,1232,71,Fire history F,0.483,0.384,0.554
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),5,0.42–0.84,1558,296,"CCHI equal (D,T,V,F)",0.519,0.417,0.609
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),5,0.42–0.84,1558,296,"Climate anomalies only (D,T,V)",0.524,0.429,0.607
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),5,0.42–0.84,1558,296,Drought frequency D,0.554,0.456,0.649
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),5,0.42–0.84,1558,296,Heat frequency T,0.562,0.443,0.665
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),5,0.42–0.84,1558,296,Vegetation stress V,0.418,0.356,0.474
+"A: MODIS burned area, national",Extra-tropical (S of 23.44°S),5,0.42–0.84,1558,296,Fire history F,0.508,0.44,0.589
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),4,0.31–0.42,456,32,"CCHI equal (D,T,V,F)",0.419,0.126,0.668
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),4,0.31–0.42,456,32,"Climate anomalies only (D,T,V)",0.247,0.049,0.469
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),4,0.31–0.42,456,32,Drought frequency D,0.217,0.022,0.433
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),4,0.31–0.42,456,32,Heat frequency T,0.476,0.102,0.764
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),4,0.31–0.42,456,32,Vegetation stress V,0.233,0.123,0.518
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),4,0.31–0.42,456,32,Fire history F,0.927,0.74,0.981
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),5,0.42–0.84,379,60,"CCHI equal (D,T,V,F)",0.46,0.342,0.568
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),5,0.42–0.84,379,60,"Climate anomalies only (D,T,V)",0.408,0.299,0.492
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),5,0.42–0.84,379,60,Drought frequency D,0.371,0.186,0.486
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),5,0.42–0.84,379,60,Heat frequency T,0.453,0.336,0.546
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),5,0.42–0.84,379,60,Vegetation stress V,0.493,0.354,0.638
+"B: Agency perimeters, five states",Tropical (N of 23.44°S),5,0.42–0.84,379,60,Fire history F,0.634,0.499,0.753
+"B: Agency perimeters, five states",Extra-tropical (S of 23.44°S),5,0.42–0.84,1243,220,"CCHI equal (D,T,V,F)",0.476,0.36,0.626
+"B: Agency perimeters, five states",Extra-tropical (S of 23.44°S),5,0.42–0.84,1243,220,"Climate anomalies only (D,T,V)",0.487,0.367,0.64
+"B: Agency perimeters, five states",Extra-tropical (S of 23.44°S),5,0.42–0.84,1243,220,Drought frequency D,0.558,0.425,0.669
+"B: Agency perimeters, five states",Extra-tropical (S of 23.44°S),5,0.42–0.84,1243,220,Heat frequency T,0.492,0.369,0.69
+"B: Agency perimeters, five states",Extra-tropical (S of 23.44°S),5,0.42–0.84,1243,220,Vegetation stress V,0.397,0.318,0.494
+"B: Agency perimeters, five states",Extra-tropical (S of 23.44°S),5,0.42–0.84,1243,220,Fire history F,0.476,0.407,0.569

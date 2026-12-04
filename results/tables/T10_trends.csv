@@ -1,0 +1,7 @@
+Series,Theil-Sen slope /decade,Kendall tau,p
+hazard_mean,0.0016,0.022,0.9024
+area_high_pct,0.8952,0.058,0.7128
+D_mean,-0.0552,-0.123,0.4172
+T_mean,0.0543,0.261,0.0781
+V_mean,-0.0153,-0.072,0.641
+F_mean,-0.0156,-0.254,0.087

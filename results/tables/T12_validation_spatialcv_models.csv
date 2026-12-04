@@ -1,0 +1,5 @@
+Outcome,Model (spatial CV),AUC,CI low,CI high
+"A: MODIS burned area, national",Random Forest,0.904,0.875,0.927
+"A: MODIS burned area, national",Logistic regression,0.874,0.835,0.906
+"B: Agency perimeters, five states",Random Forest,0.918,0.885,0.946
+"B: Agency perimeters, five states",Logistic regression,0.927,0.898,0.951
